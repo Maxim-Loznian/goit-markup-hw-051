@@ -725,3 +725,7 @@ body {
 .review-form-submit-btn:focus {
   background-color: #404bbf;
 }
+
+.textarea {
+  margin-bottom: 16px;
+}
